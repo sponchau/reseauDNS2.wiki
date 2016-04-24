@@ -14,9 +14,9 @@ Pour lancer le dépot, on utilise la commande :
  - ### Comment le configurer?
 Il fonctionne avec bind. Pour l'installer ==> apt-get install bind9
 
- - Le fichier de zone du dns est confguré dans le fichier /etc/bind/db.ephec-ti.
+- Le fichier de zone du dns est confguré dans le fichier /etc/bind/db.ephec-ti.
 
- - La zone est déclarée dans le fichier /etc/bind/named.conf.local.
+- La zone est déclarée dans le fichier /etc/bind/named.conf.local.
 
 ## Serveur WEB
 
@@ -26,14 +26,14 @@ Ce container docker se trouve sur le vps de Simon.
 
  - ### Comment le créer?
 Pour lancer le serveur web, on utilise cette commande : 
- - sudo docker run -itd --name=WEB -p 80:80 ubuntu (la première fois)
- - sudo docker run -itd --name=WEB -p 80:80 simponchau/web (pour lancer depuis l'image que l'on a créer)
+- sudo docker run -itd --name=WEB -p 80:80 ubuntu (la première fois)
+- sudo docker run -itd --name=WEB -p 80:80 simponchau/web (pour lancer depuis l'image que l'on a créer)
 
  - ### Comment le configurer?
 Il fonctionne avec apache. Pour l'installer ==> apt-get install apache2
 
- - La page html se trouve dans le fichier /var/www/html
- - Les config se trouvent dans /etc/apache2
+- La page html se trouve dans le fichier /var/www/html
+- Les config se trouvent dans /etc/apache2
 
 ## Serveur B2B
 
@@ -43,11 +43,11 @@ Ce container docker se trouve sur le vps de Cyril.
 
  - ### Comment le créer?
 Pour lancer le serveur web, on utilise cette commande : 
- - sudo docker run -itd --name=B2B -p 80:80 ubuntu (la première fois)
- - sudo docker run -itd --name=B2B -p 80:80 simponchau/b2b (pour lancer depuis l'image que l'on a créer)
+- sudo docker run -itd --name=B2B -p 80:80 ubuntu (la première fois)
+- sudo docker run -itd --name=B2B -p 80:80 simponchau/b2b (pour lancer depuis l'image que l'on a créer)
 
  - ### Comment le configurer?
 Il fonctionne avec apache. Pour l'installer ==> apt-get install apache2
 
- - La page html se trouve dans le fichier /var/www/html
- - Les config se trouvent dans /etc/apache2
+- La page html se trouve dans le fichier /var/www/html
+- Les config se trouvent dans /etc/apache2
