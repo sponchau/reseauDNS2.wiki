@@ -68,6 +68,8 @@ Il fonctionne avec apache. Pour l'installer ==> apt-get install apache2
 - La page html se trouve dans le fichier /var/www/html
 - Les config se trouvent dans /etc/apache2
 - Pour modifier les droits d'accecibilité il faut aller dans /etc/apache2/apache2.conf et dans <Directory /var/www/> mettre les deux lignes suivantes : 
-- allow from 193.190.65.65
-- deny from all
+
+allow from 193.190.65.65
+
+deny from all
 
