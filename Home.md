@@ -1,5 +1,7 @@
 # Projet réseau
 
+## Général
+
 ## Serveur DNS
 
  - ### Description
