@@ -15,7 +15,14 @@ Il fonctionne avec bind. Pour l'installer ==> apt-get install bind9
  - La zone est déclarée dans le fichier /etc/bind/named.conf.local.
 
 ## Serveur WEB
+Ce serveur Web est accessible par tous les utilisateurs d'internet et est addressé à tous les clients.
+Ce container docker se trouve sur le vps de Simon.
+Pour lancer le serveur web, on utilise cette commande : 
+ - sudo docker run -itd --name=WEB -p 80:80 ubuntu (la première fois)
+ - sudo docker run -itd --name=WEB -p 80:80 simponchau/web (pour lancer depuis l'image que l'on a créer)
 
-Pour lancer les serveurs webs, on utilise ces commandes : 
- - sudo docker run -itd --name=WEB -p 80:80 ubuntu (pour le serveur accesible par tous, il se trouve sur le docker de Simon)
- 
+Il fonctionne avec apache. Pour l'installer ==> apt-get install apache2
+
+ - La page html se trouve dans le fichier /var/www/html
+ - Les config se trouvent dans /etc/apache2
+
