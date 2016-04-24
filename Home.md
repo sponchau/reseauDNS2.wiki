@@ -20,12 +20,16 @@ Il fonctionne avec bind. Pour l'installer ==> apt-get install bind9
 
 ## Serveur WEB
 
+ - ### Description
 Ce serveur Web est accessible par tous les utilisateurs d'internet et est addressé à tous les clients.
 Ce container docker se trouve sur le vps de Simon.
+
+ - ### Comment le créer?
 Pour lancer le serveur web, on utilise cette commande : 
  - sudo docker run -itd --name=WEB -p 80:80 ubuntu (la première fois)
  - sudo docker run -itd --name=WEB -p 80:80 simponchau/web (pour lancer depuis l'image que l'on a créer)
 
+ - ### Comment le configurer?
 Il fonctionne avec apache. Pour l'installer ==> apt-get install apache2
 
  - La page html se trouve dans le fichier /var/www/html
@@ -33,14 +37,17 @@ Il fonctionne avec apache. Pour l'installer ==> apt-get install apache2
 
 ## Serveur B2B
 
+ - ### Description
 Ce serveur Web est accessible par tous les utilisateurs d'internet et est addressé aux autres entreprises.
 Ce container docker se trouve sur le vps de Cyril.
+
+ - ### Comment le créer?
 Pour lancer le serveur web, on utilise cette commande : 
  - sudo docker run -itd --name=B2B -p 80:80 ubuntu (la première fois)
  - sudo docker run -itd --name=B2B -p 80:80 simponchau/b2b (pour lancer depuis l'image que l'on a créer)
 
+ - ### Comment le configurer?
 Il fonctionne avec apache. Pour l'installer ==> apt-get install apache2
-
 
  - La page html se trouve dans le fichier /var/www/html
  - Les config se trouvent dans /etc/apache2
