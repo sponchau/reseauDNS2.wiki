@@ -48,6 +48,6 @@ Il fonctionne avec apache et php car il communique avec la base de donnée à l'
 - apt-get install php5-common libapache2-mod-php5 php5-cli
 - apt-get install apache2
 
-- ### Config
+ - ### Configs
 - La page html se trouve dans le fichier /var/www/html
 - Les config se trouvent dans /etc/apache2
