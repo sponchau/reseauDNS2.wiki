@@ -44,7 +44,10 @@ Pour lancer le serveur web, on utilise cette commande :
 - sudo docker run -itd --name=B2B -p 80:80 simponchau/b2b (pour lancer depuis l'image que l'on a créer)
 
  - ### Comment le configurer?
-Il fonctionne avec apache. Pour l'installer ==> apt-get install apache2.
-Il faut également installer php car il communique avec la base de donnée à l'aude de celui-ci. Pour l'installer ==> apt-get install php5-common libapache2-mod-php5 php5-cli
+Il fonctionne avec apache et php car il communique avec la base de donnée à l'aide de celui-ci. Pour les installer ==> 
+- apt-get install php5-common libapache2-mod-php5 php5-cli
+- apt-get install apache2
+
+- ### Config
 - La page html se trouve dans le fichier /var/www/html
 - Les config se trouvent dans /etc/apache2
