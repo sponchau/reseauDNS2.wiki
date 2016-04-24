@@ -45,5 +45,6 @@ Pour lancer le serveur web, on utilise cette commande :
 
  - ### Comment le configurer?
 Il fonctionne avec apache. Pour l'installer ==> apt-get install apache2
+Il faut également installer php car il communique avec la base de donnée à l'aude de celui-ci. Pour l'installer ==> apt-get install php5-common libapache2-mod-php5 php5-cli
 - La page html se trouve dans le fichier /var/www/html
 - Les config se trouvent dans /etc/apache2
