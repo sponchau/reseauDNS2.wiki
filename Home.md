@@ -17,5 +17,5 @@ Il fonctionne avec bind. Pour l'installer ==> apt-get install bind9
 ## Serveur WEB
 
 Pour lancer les serveurs webs, on utilise ces commandes : 
- - sudo docker run -itd --name=WEB -p 80:80 ubuntu (pour le serveur accesible par tous)
- -- il se trouve sur le docker de Simon
+ - sudo docker run -itd --name=WEB -p 80:80 ubuntu (pour le serveur accesible par tous, il se trouve sur le docker de Simon)
+ 
