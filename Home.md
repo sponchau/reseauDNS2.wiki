@@ -2,7 +2,7 @@
 
 ## Général
 
- - ### exemple commit
+  - ### Exemple commit
 - sudo docker commit B2B simponchau/b2b
 - sudo docker push simponchau/b2b
 
