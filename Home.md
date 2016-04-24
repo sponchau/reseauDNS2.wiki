@@ -8,4 +8,5 @@ Pour lancer le dépot, on utilise la commande :
 Il fonctionne avec bind. Pour l'installer ==> apt-get install bind
 
 Le fichier de zone du dns est confguré dans le fichier /etc/bind/db.ephec-ti.
+
 La zone est déclarée dans le fichier /etc/bind/named.conf.local.
