@@ -29,7 +29,6 @@ Pour lancer le serveur web, on utilise cette commande :
 
  - ### Comment le configurer?
 Il fonctionne avec apache. Pour l'installer ==> apt-get install apache2
-
 - La page html se trouve dans le fichier /var/www/html
 - Les config se trouvent dans /etc/apache2
 
@@ -46,6 +45,5 @@ Pour lancer le serveur web, on utilise cette commande :
 
  - ### Comment le configurer?
 Il fonctionne avec apache. Pour l'installer ==> apt-get install apache2
-
 - La page html se trouve dans le fichier /var/www/html
 - Les config se trouvent dans /etc/apache2
